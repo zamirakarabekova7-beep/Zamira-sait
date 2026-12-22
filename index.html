@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Азат & Салтанат | Үйлөнүү тою</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#faf5ee;color:#65513f;font-family:Montserrat,sans-serif}
+.hero{
+min-height:100vh;display:flex;align-items:center;justify-content:center;
+text-align:center;color:white;padding:30px;
+background:linear-gradient(#0005,#0006),url('images/photo1.jpg') center/cover;
+}
+.frame{border:1px solid #ead4b3;padding:65px 25px;width:100%;max-width:800px}
+.small{letter-spacing:5px;font-size:12px;text-transform:uppercase}
+h1,h2,.names{font-family:'Cormorant Garamond',serif;font-weight:400}
+h1{font-size:clamp(60px,12vw,110px);line-height:1}
+h1 span{display:block;color:#e9cfaa;font-size:.55em;margin:12px}
+.date{letter-spacing:5px;margin-top:30px}
+.ornament{color:#c19b6b;font-size:27px;margin:25px}
+section{padding:90px 20px;text-align:center}
+.container{max-width:850px;margin:auto}
+h2{font-size:clamp(42px,8vw,65px);margin-bottom:25px;color:#82694e}
+p{font-size:14px;line-height:2}
+.label{font-size:11px;letter-spacing:4px;color:#b18a60;margin-bottom:15px}
+.details{background:#f0e5d8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:45px}
+.item{padding:25px 10px;border-top:1px solid #c4a47e;border-bottom:1px solid #c4a47e}
+.item strong{display:block;font-family:'Cormorant Garamond';font-size:30px;font-weight:400;margin-bottom:10px}
+.item span{font-size:12px;line-height:1.8}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:35px}
+.photos img{width:100%;height:330px;object-fit:cover;background:#e6d8c9}
+.photos img:first-child{grid-column:1/-1;height:480px}
+.family{background:#eee2d6}
+.names{font-size:38px;color:#a1805b;margin:20px}
+.countdown{display:flex;justify-content:center;gap:25px;margin:35px 0}
+.countdown b{display:block;font-family:'Cormorant Garamond';font-size:38px;font-weight:400}
+.countdown small{font-size:10px;letter-spacing:2px}
+.map{display:inline-block;margin-top:25px;color:#82694e;text-decoration:none;border-bottom:1px solid #b18a60;padding-bottom:5px;font-size:13px}
+.closing{
+min-height:65vh;display:flex;align-items:center;justify-content:center;
+color:white;background:linear-gradient(#0005,#0006),url('images/photo7.jpg') center/cover
+}
+.closing h2{color:white}
+footer{text-align:center;padding:25px;font-size:10px;letter-spacing:3px}
+.reveal{opacity:0;transform:translateY(35px);transition:all 1s ease}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:600px){
+.grid{grid-template-columns:1fr;gap:12px}
+.photos img{height:220px}
+.photos img:first-child{height:330px}
+section{padding:65px 18px}
+.countdown{gap:15px}
+.countdown b{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<header class="hero">
+<div class="frame reveal">
+<div class="small">Үйлөнүү тоюна чакыруу</div>
+<div class="ornament">✧ ❦ ✧</div>
+<h1>Азат <span>&</span> Салтанат</h1>
+<div class="ornament">❦</div>
+<div class="date">15 · ИЮНЬ · 2027</div>
+</div>
+</header>
+
+<section>
+<div class="container reveal">
+<div class="label">БИЗДИН ӨЗГӨЧӨ КҮНҮБҮЗ</div>
+<h2>Урматтуу коноктор!</h2>
+<p>
+Сиздерди жашообуздагы эң бактылуу жана унутулгус күндөрдүн бири —
+үйлөнүү тоюбуздун салтанатына чакырабыз.
+Бул кубанычтуу күнү биздин жаныбызда болуп,
+бактыбызга ортоктош болуңуздар.
+Сиздердин катышууңуздар биз үчүн чоң сыймык!
+</p>
+<div class="ornament">✧ ❦ ✧</div>
+<div class="names">Азат & Салтанат</div>
+</div>
+</section>
+
+<section class="details">
+<div class="container reveal">
+<div class="label">САЛТАНАТТЫН МААЛЫМАТЫ</div>
+<h2>Той күнү</h2>
+<div class="grid">
+<div class="item">
+<strong>15-июнь</strong>
+<span>Шейшемби<br>2027-жыл</span>
+</div>
+<div class="item">
+<strong>16:00</strong>
+<span>Конокторду күтүү<br>Тойдун башталышы</span>
+</div>
+<div class="item">
+<strong>Улуу Тоо</strong>
+<span>Суеркулова көчөсү, 136<br>Бишкек шаары</span>
+</div>
+</div>
+<a class="map" target="_blank" rel="noopener"
+href="https://www.google.com/maps/search/?api=1&query=Улуу+Тоо+Суеркулова+136+Бишкек">
+Картадан даректи көрүү
+</a>
+</div>
+</section>
+
+<section>
+<div class="container reveal">
+<div class="label">СҮЙҮҮ БАЯНЫБЫЗ</div>
+<h2>Эстен кеткис көз ирмемдер</h2>
+<div class="photos">
+<img src="images/photo2.jpg" alt="Азат жана Салтанат">
+<img src="images/photo3.jpg" alt="Жубайлар">
+<img src="images/photo4.jpg" alt="Гүлдөр">
+<img src="images/photo5.jpg" alt="Той жасалгасы">
+<img src="images/photo6.jpg" alt="Сүйүү көз ирмеми">
+</div>
+</div>
+</section>
+
+<section class="family">
+<div class="container reveal">
+<div class="label">АК БАТАЛУУ КҮН</div>
+<h2>Сиздерди күтөбүз!</h2>
+<p>Күйөө баланын апасы</p>
+<div class="names">Замира</div>
+<div class="ornament">❦</div>
+<p>Келип, кубанычыбызга ортоктош болуңуздар!</p>
+
+<div class="countdown">
+<div><b id="days">0</b><small>КҮН</small></div>
+<div><b id="hours">0</b><small>СААТ</small></div>
+<div><b id="minutes">0</b><small>МҮНӨТ</small></div>
+<div><b id="seconds">0</b><small>СЕКУНД</small></div>
+</div>
+<p>Тойго калган убакыт</p>
+</div>
+</section>
+
+<section class="closing">
+<div class="container reveal">
+<div class="label" style="color:#f0d9b8">15 · 06 · 2027</div>
+<h2>Сүйүүбүздүн майрамы</h2>
+<div class="names" style="color:#f0d9b8">Азат & Салтанат</div>
+</div>
+</section>
+
+<footer>АЗАТ & САЛТАНАТ · 15 ИЮНЬ 2027</footer>
+
+<script>
+// Бөлүмдөр кезеги менен анимацияланып ачылат
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.15});
+
+document.querySelectorAll('.reveal').forEach((el,i)=>{
+el.style.transitionDelay=Math.min(i*120,500)+'ms';
+observer.observe(el);
+});
+
+// Тойго калган убакыт
+const wedding=new Date('2027-06-15T16:00:00+06:00').getTime();
+
+function countdown(){
+let t=Math.max(0,wedding-Date.now());
+document.getElementById('days').textContent=Math.floor(t/86400000);
+document.getElementById('hours').textContent=Math.floor(t%86400000/3600000);
+document.getElementById('minutes').textContent=Math.floor(t%3600000/60000);
+document.getElementById('seconds').textContent=Math.floor(t%60000/1000);
+}
+countdown();
+setInterval(countdown,1000);
+
+// Музыка: браузер autoplay үнүнө уруксат бербеши мүмкүн
+const music=document.getElementById('music');
+music.volume=.45;
+music.play().catch(()=>{});
+</script>
+
+</body>
+</html>
